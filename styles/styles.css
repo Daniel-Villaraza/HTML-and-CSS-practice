@@ -10,12 +10,19 @@ body {
 h1 {
     background-color: chartreuse;
     font-family: sans-serif;
+    padding-left: 1000px;
 }
 img {
-    /* height: 500px;
-    width: 1000px; */
+    height: 500px;
+    width: 500px;
+    padding-right: 500px;
+    /* margin: 500px; */
 }
 
 div {
     background-color: red;
+}
+
+one {
+
 }
